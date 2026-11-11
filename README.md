@@ -6,6 +6,8 @@ The waitlist is served at https://pureprep.app/waitlist/ (everything lives in `w
 
 - `waitlist/index.html`: landing page and sign-up form (posts to the Pure Prep Waitlist Google Form in the background)
 - `waitlist/privacy.html`: waitlist privacy policy
+- `support/index.html`: public App Store support page at https://pureprep.app/support
+- `app-privacy/index.html`: public Pure Prep app privacy policy at https://pureprep.app/app-privacy (the waitlist policy stays at /waitlist/privacy.html)
 - `index.html`: redirects `/` to `/waitlist/`, keeping the query string (UTM params) and hash
 - `privacy.html`: redirects the old `/privacy.html` to `/waitlist/privacy.html`
 - `404.html`: redirects unknown paths to `/waitlist/`
