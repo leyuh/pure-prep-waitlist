@@ -1,0 +1,106 @@
+/* Pure Prep landing page (root). Builds on /waitlist/styles.css (palette, type, header, footer). */
+.hero { padding-top: 22px; }
+.hero-copy { text-align: left; }
+.app-id { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; }
+.app-icon {
+  width: 76px; height: 76px; border-radius: 18px; display: block; flex: none;
+  box-shadow: 0 8px 22px rgba(63, 90, 58, 0.22), 0 0 0 1px rgba(63, 90, 58, 0.12);
+}
+.app-id .eyebrow { margin: 0; }
+.app-id .app-name { margin: 4px 0 0; font: 600 1.1rem/1.2 var(--font-display); color: var(--text); }
+
+.price-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+  padding: 18px 18px 16px; margin: 0 0 20px; box-shadow: var(--shadow); position: relative; overflow: hidden;
+  max-width: 440px;
+}
+.price-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: var(--tri); }
+.price-tag {
+  display: inline-flex; align-items: center; gap: 8px; margin: 2px 0 10px;
+  font-size: 0.74rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--orange-ink); background: var(--orange-tint); border: 1px solid rgba(184, 107, 75, 0.45);
+  padding: 5px 10px; border-radius: 99px;
+}
+.price-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 4px; }
+.price-now { font: 700 2.6rem/1 var(--font-display); color: var(--accent-deep); letter-spacing: -0.02em; }
+.price-was { font: 600 1.35rem/1 var(--font-display); color: var(--muted); text-decoration: line-through; text-decoration-color: var(--terracotta); text-decoration-thickness: 2px; }
+.price-note { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; }
+.price-note b { color: var(--text); }
+
+.stores { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 14px; }
+.badge {
+  display: inline-flex; align-items: center; gap: 10px; height: 56px; padding: 0 18px 0 14px;
+  border-radius: 12px; text-decoration: none; line-height: 1; white-space: nowrap;
+}
+.badge svg { flex: none; }
+.badge .b-text { display: flex; flex-direction: column; gap: 3px; }
+.badge .b-small { font: 500 0.72rem/1 var(--font-body); letter-spacing: 0.01em; }
+.badge .b-big { font: 600 1.42rem/1 -apple-system, "SF Pro Display", system-ui, "Helvetica Neue", sans-serif; letter-spacing: -0.02em; }
+.badge-apple { background: #000; color: #fff; border: 1px solid #a6a6a6; box-shadow: 0 6px 16px rgba(0,0,0,0.18); transition: transform .12s, box-shadow .12s; }
+.badge-apple:hover { color: #fff; transform: translateY(-1px); box-shadow: 0 10px 20px rgba(0,0,0,0.22); }
+.badge-apple:active { transform: translateY(0); }
+.badge-play { background: rgba(255, 250, 242, 0.75); color: var(--muted); border: 1px dashed rgba(82, 92, 76, 0.45); cursor: default; }
+.badge-play .b-big { font-size: 1.2rem; color: var(--text); }
+
+.android-line { margin: 0; font-size: 0.92rem; color: var(--muted); }
+.android-line a { font-weight: 700; }
+
+/* Hero visual: the six templates */
+.templates-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 22px;
+  padding: 22px 18px 18px; box-shadow: 0 14px 34px rgba(63, 90, 58, 0.14), inset 0 1px 0 rgba(255,255,255,0.8);
+  position: relative; overflow: hidden;
+}
+.templates-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: var(--tri); }
+.templates-card .plate-label { margin: 0 0 4px; }
+.templates-card .sub { margin: 0 0 14px; color: var(--muted); font-size: 0.95rem; }
+.tpl { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.tpl li {
+  display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 14px;
+  background: var(--paper); border: 1px solid rgba(217, 208, 189, 0.85);
+  font-weight: 650; font-size: 0.95rem; color: var(--text);
+}
+.tpl li i { width: 10px; height: 10px; border-radius: 50%; flex: none; background: var(--mac-p); box-shadow: 0 0 0 3px rgba(79, 122, 72, 0.18); }
+.tpl li:nth-child(3n+2) i { background: var(--mac-c); box-shadow: 0 0 0 3px rgba(184, 107, 75, 0.18); }
+.tpl li:nth-child(3n) i { background: var(--mac-f); box-shadow: 0 0 0 3px rgba(154, 122, 46, 0.2); }
+.tpl small { display: block; font-weight: 500; color: var(--muted); font-size: 0.8rem; }
+.templates-card .plate-foot { margin: 14px 0 0; font-size: 0.84rem; color: var(--muted); }
+
+/* Features */
+.benefits .benefit:nth-child(4) { border-top-color: var(--mac-p); }
+.benefits .benefit:nth-child(5) { border-top-color: var(--mac-c); }
+.benefits .benefit:nth-child(6) { border-top-color: var(--mac-f); }
+.benefits .benefit:nth-child(5) .num { background: var(--orange-tint); color: var(--orange-ink); }
+.benefits .benefit:nth-child(6) .num { background: var(--yellow-tint); color: var(--yellow-ink); }
+
+/* Get it + socials */
+.get {
+  padding-bottom: 44px; margin-top: 44px;
+  background: linear-gradient(180deg, rgba(79, 122, 72, 0.11), rgba(79, 122, 72, 0.05));
+  border-top: 1px solid rgba(79, 122, 72, 0.2);
+}
+.get-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 26px 20px 22px;
+  box-shadow: var(--shadow); text-align: center;
+}
+.get-card .app-icon { margin: 0 auto 14px; width: 84px; height: 84px; border-radius: 20px; }
+.get-card h2 { font-size: clamp(1.55rem, 5.6vw, 2.1rem); line-height: 1.15; margin: 0 0 8px; }
+.get-card > p { color: var(--muted); margin: 0 auto 18px; max-width: 30em; }
+.get-card .stores { justify-content: center; }
+.socials { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 18px 0 0; padding: 18px 0 0; border-top: 1px solid var(--linen); }
+.socials p { width: 100%; margin: 0 0 4px; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-deep); }
+.social {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 10px 16px;
+  border-radius: 99px; text-decoration: none; font-weight: 700; font-size: 0.95rem;
+  color: var(--accent-deep); background: var(--paper); border: 1px solid rgba(79, 122, 72, 0.35);
+}
+.social:hover { background: var(--green-tint); color: var(--accent-deep); }
+.social svg { width: 20px; height: 20px; flex: none; }
+.fine-print { margin: 16px auto 0; font-size: 0.82rem; color: var(--muted); max-width: 34em; }
+
+@media (min-width: 760px) {
+  .hero { padding-top: 48px; }
+  .hero-grid { grid-template-columns: 1.15fr 1fr; }
+  .benefits { grid-template-columns: repeat(3, 1fr); }
+  .get-card { padding: 38px 40px 30px; max-width: 760px; margin: 0 auto; }
+}
