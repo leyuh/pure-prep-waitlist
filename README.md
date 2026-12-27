@@ -4,7 +4,7 @@ Static landing page and waitlist for [Pure Prep](https://pureprep.app), served b
 
 Pure Prep was built with AI-assisted development. I (Claire / leyuh) designed, directed, and shipped the product. The iOS app is live on the App Store, and the site is at [https://pureprep.app](https://pureprep.app).
 
-The root (https://pureprep.app/) is the Beta landing page: App Store download (limited-time $11.99, was $14.99, one-time lifetime unlock), Google Play coming soon, and Instagram / TikTok links. The waitlist is served at https://pureprep.app/waitlist/ (everything lives in `waitlist/`).
+The root (https://pureprep.app/) is the landing page: Pure Prep is completely free on the web (https://app.pureprep.app) and on iPhone (App Store), with Google Play coming soon and Instagram / TikTok links. The waitlist is served at https://pureprep.app/waitlist/ (everything lives in `waitlist/`).
 
 - `waitlist/index.html`: landing page and sign-up form (posts to the Pure Prep Waitlist Google Form in the background)
 - `waitlist/privacy.html`: waitlist privacy policy
